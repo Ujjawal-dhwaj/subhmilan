@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShubhMilan — Rishtey Jo Dilon Se Judte Hain</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo" id="logoHome">
+      <span class="logo-knot">&#10038;</span>
+      <span class="logo-text">Shubh<em>Milan</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#" data-view="landing">Home</a>
+      <a href="#" data-view="dashboard" class="auth-only">Rishtey</a>
+      <a href="#" data-view="matches" class="auth-only">Mere Interest</a>
+      <a href="#" data-view="chat" class="auth-only">Chat</a>
+      <a href="#" data-view="profileEdit" class="auth-only">Meri Profile</a>
+    </nav>
+    <div class="nav-actions guest-only">
+      <button class="btn btn-ghost" id="loginNavBtn">Login</button>
+      <button class="btn btn-gold" id="registerNavBtn">Free Registration</button>
+    </div>
+    <div class="nav-actions auth-only">
+      <div class="nav-user" id="navUserChip">
+        <span class="nav-user-avatar" id="navUserAvatar"></span>
+        <span id="navUserName"></span>
+      </div>
+      <button class="btn btn-ghost" id="logoutBtn">Logout</button>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu kholein">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============================================================
+     VIEW: LANDING
+============================================================ -->
+<main id="view-landing" class="view">
+
+  <section class="hero" id="home">
+    <div class="hero-ornament"></div>
+    <div class="hero-inner">
+      <div class="hero-frame">
+        <p class="eyebrow"> Khushhaal Vivaah Ki Shururaat</p>
+        <h1 class="hero-title">
+          Jahan Do Dil <span class="accent-script">Ek Milan</span> Mein Bandhte Hain
+        </h1>
+        <p class="hero-sub">India ka apna matrimonial manch — register karein, profiles dekhein, interest bhejein aur seedhe chat karein.</p>
+
+        <div class="hero-cta-row">
+          <button class="btn btn-gold btn-lg" id="heroRegisterBtn">Free Mein Registration Karein</button>
+          <button class="btn btn-outline-light btn-lg" id="heroLoginBtn">Main Pehle Se Registered Hoon</button>
+        </div>
+      </div>
+    </div>
+    <div class="hero-fade"></div>
+  </section>
+
+  <section class="trust-strip">
+    <div class="trust-item">&#128737; 100% Verified Profiles</div>
+    <div class="trust-item">&#128274; Private &amp; Secure</div>
+    <div class="trust-item">&#128172; Seedha Chat Karein</div>
+    <div class="trust-item">&#128181; No Hidden Charges</div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-art">
+        <div class="mandala-ring"></div>
+        <div class="about-card">
+          <p>❤️ 100% Free Sign Up – Apne humsafar se milne ka pehla kadam uthaiye.</p>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">Hamari Kahani</p>
+        <h2>Parampara Aur Bharosa, <br>Ek Milan Mein Bandhe</h2>
+        <p class="lead">Lakhon parivaron ne apne bête-betiyon ke liye sahi jeevansathi yahin paaya hai. Hum sirf ek app nahi, ek vishwas hain.</p>
+        <ul class="about-points">
+          <li><strong>Smart Matching</strong> — Umar, shahar aur pasand ke aadhar par sateek rishtey.</li>
+          <li><strong>Interest &amp; Chat</strong> — Interest bhejein, accept hone par seedhe baat karein.</li>
+          <li><strong>Family First</strong> — Surakshit aur private, sirf aapke control mein.</li>
+        </ul>
+        <button class="btn btn-outline" id="aboutRegisterBtn">Abhi Shuru Karein</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps">
+    <p class="eyebrow center">Prakriya</p>
+    <h2 class="section-title center">Sirf 3 Kadam, Aapke Jeevansathi Tak</h2>
+    <div class="steps-row">
+      <div class="step">
+        <div class="step-icon">&#128221;</div>
+        <h3>Free Profile Banayein</h3>
+        <p>Apni jaankari bharein — 2 minute mein registration poora.</p>
+      </div>
+      <div class="step-divider"></div>
+      <div class="step">
+        <div class="step-icon">&#10024;</div>
+        <h3>Rishtey Dekhein</h3>
+        <p>Apke shahar aur pasand ke mutabik profiles browse karein.</p>
+      </div>
+      <div class="step-divider"></div>
+      <div class="step">
+        <div class="step-icon">&#128172;</div>
+        <h3>Interest Bhejein, Chat Karein</h3>
+        <p>Interest accept hone par seedhe chat shuru karein.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="cta-card">
+      <h2>Aapka Jeevansathi Aapka Intezaar Kar Raha Hai</h2>
+      <p>Aaj hi apni free profile banayein aur shururaat karein apni naye safar ki.</p>
+      <button class="btn btn-gold btn-lg" id="ctaRegisterBtn">Free Mein Shuru Karein</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     VIEW: AUTH (Register / Login combined screen)
+============================================================ -->
+<main id="view-auth" class="view auth-page">
+  <div class="auth-wrap">
+    <div class="auth-art">
+      <div class="auth-ornament"></div>
+      <div class="auth-art-inner">
+        <span class="logo-knot lg">&#10038;</span>
+        <h2>Shubh<em>Milan</em></h2>
+        <p>Rishtey jo dilon se judte hain.<br>Apna safar shuru karein.</p>
+      </div>
+    </div>
+    <div class="auth-box">
+
+      <!-- Tabs -->
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="register">Registration</button>
+        <button class="auth-tab" data-tab="login">Login</button>
+      </div>
+
+      <!-- Register form -->
+      <form class="auth-form" id="registerForm">
+        <p class="form-error" id="registerError"></p>
+        <div class="form-row-2">
+          <div class="field">
+            <label>Pura Naam</label>
+            <input type="text" id="regName" placeholder="Jaise: Ananya Sharma" required>
+          </div>
+          <div class="field">
+            <label>Umar</label>
+            <input type="number" id="regAge" min="18" max="70" placeholder="26" required>
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="field">
+            <label>Main Hoon</label>
+            <select id="regGender" required>
+              <option value="" disabled selected>Chunein...</option>
+              <option value="male">Purush (Var)</option>
+              <option value="female">Mahila (Vadhu)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Shahar</label>
+            <input type="text" id="regCity" placeholder="Jaise: Jaipur" required>
+          </div>
+        </div>
+        <div class="field">
+          <label>Profession</label>
+          <input type="text" id="regProfession" placeholder="Jaise: Software Engineer" required>
+        </div>
+        <div class="form-row-2">
+          <div class="field">
+            <label>Mobile Number</label>
+            <input type="tel" id="regMobile" placeholder="10 digit number" required>
+          </div>
+          <div class="field">
+            <label>Password</label>
+            <input type="password" id="regPassword" placeholder="Kam se kam 4 character" required>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-gold full">Free Registration Poori Karein</button>
+        <p class="auth-switch">Pehle se account hai? <a href="#" data-tab="login">Login karein</a></p>
+      </form>
+
+      <!-- Login form -->
+      <form class="auth-form hidden" id="loginForm">
+        <p class="form-error" id="loginError"></p>
+        <div class="field">
+          <label>Mobile Number</label>
+          <input type="tel" id="loginMobile" placeholder="Registered mobile number" required>
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input type="password" id="loginPassword" placeholder="Aapka password" required>
+        </div>
+        <button type="submit" class="btn btn-gold full">Login Karein</button>
+        <p class="auth-switch">Naye hain? <a href="#" data-tab="register">Free Registration Karein</a></p>
+      </form>
+
+    </div>
+  </div>
+</main>
+
+<!-- ============================================================
+     VIEW: DASHBOARD (profile browsing)
+============================================================ -->
+<main id="view-dashboard" class="view app-view">
+  <section class="dash-head">
+    <div>
+      <p class="eyebrow">Namaste, <span id="dashUserName"></span></p>
+      <h2 class="section-title">Aapke Liye Chuninda Rishtey</h2>
+    </div>
+    <div class="filter-pills">
+      <button class="pill active" data-filter="all">Sabhi</button>
+      <button class="pill" data-filter="near" id="cityFilterPill">Mere Shahar Mein</button>
+    </div>
+  </section>
+
+  <div class="profile-grid" id="profileGrid"></div>
+  <div class="empty-state hidden" id="dashEmpty">
+    <span class="empty-icon">&#128172;</span>
+    <h3>Abhi koi profile nahi mili</h3>
+    <p>Jab aur log register karenge, unki profiles yahan dikhayi jayengi. Apne dost ya parivaar ko bhi ShubhMilan join karne ke liye kahein!</p>
+  </div>
+</main>
+
+<!-- ============================================================
+     VIEW: MATCHES (Interests sent / received)
+============================================================ -->
+<main id="view-matches" class="view app-view">
+  <section class="dash-head">
+    <div>
+      <p class="eyebrow">Connections</p>
+      <h2 class="section-title">Mere Interest Aur Matches</h2>
+    </div>
+  </section>
+
+  <div class="match-tabs">
+    <button class="match-tab active" data-mtab="received">Aaye Hue Interest</button>
+    <button class="match-tab" data-mtab="sent">Bheje Hue Interest</button>
+    <button class="match-tab" data-mtab="connected">Connected (Chat Karein)</button>
+  </div>
+
+  <div class="match-list" id="matchList"></div>
+  <div class="empty-state hidden" id="matchEmpty">
+    <span class="empty-icon">&#128150;</span>
+    <h3>Yahan Kuch Nahi Hai</h3>
+    <p>Dashboard se profiles dekhein aur interest bhejein, wo yahan dikhayi denge.</p>
+  </div>
+</main>
+
+<!-- ============================================================
+     VIEW: PROFILE EDIT
+============================================================ -->
+<main id="view-profileEdit" class="view app-view narrow">
+  <section class="dash-head">
+    <div>
+      <p class="eyebrow">Settings</p>
+      <h2 class="section-title">Meri Profile</h2>
+    </div>
+  </section>
+  <div class="edit-card">
+    <div class="edit-avatar-row">
+      <span class="edit-avatar" id="editAvatar"></span>
+      <div>
+        <h3 id="editNamePreview"></h3>
+        <p id="editMetaPreview" class="muted"></p>
+      </div>
+    </div>
+    <form class="auth-form" id="editForm">
+      <div class="form-row-2">
+        <div class="field"><label>Pura Naam</label><input type="text" id="editName" required></div>
+        <div class="field"><label>Umar</label><input type="number" id="editAge" min="18" max="70" required></div>
+      </div>
+      <div class="form-row-2">
+        <div class="field"><label>Shahar</label><input type="text" id="editCity" required></div>
+        <div class="field"><label>Profession</label><input type="text" id="editProfession" required></div>
+      </div>
+      <div class="field">
+        <label>Mere Baare Mein (About Me)</label>
+        <textarea id="editAbout" rows="4" placeholder="Apne baare mein kuch likhein..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-gold full">Profile Update Karein</button>
+    </form>
+  </div>
+</main>
+
+<!-- ============================================================
+     VIEW: CHAT
+============================================================ -->
+<main id="view-chat" class="view app-view chat-view">
+  <div class="chat-shell">
+    <aside class="chat-sidebar">
+      <h3 class="chat-sidebar-title">Connections</h3>
+      <div class="chat-thread-list" id="chatThreadList"></div>
+    </aside>
+    <section class="chat-main">
+      <div class="chat-empty-state" id="chatEmptyState">
+        <span class="empty-icon">&#128172;</span>
+        <h3>Koi Connection Chunein</h3>
+        <p>Baat karne ke liye left side se ek connection chunein.</p>
+      </div>
+      <div class="chat-active hidden" id="chatActive">
+        <header class="chat-header">
+          <span class="chat-header-avatar" id="chatHeaderAvatar"></span>
+          <div>
+            <h3 id="chatHeaderName"></h3>
+            <p id="chatHeaderMeta" class="muted"></p>
+          </div>
+        </header>
+        <div class="chat-messages" id="chatMessages"></div>
+        <form class="chat-input-row" id="chatForm">
+          <input type="text" id="chatInput" placeholder="Apna message likhein..." autocomplete="off">
+          <button type="submit" class="btn btn-gold">Bhejein</button>
+        </form>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- ============================================================
+     VIEW: PUBLIC PROFILE (detail view)
+============================================================ -->
+<div class="modal-overlay" id="profileModalOverlay">
+  <div class="modal-card wide">
+    <button class="modal-close" id="profileModalClose">&times;</button>
+    <div class="profile-detail" id="profileDetailBody"></div>
+  </div>
+</div>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-text light">Shubh<em>Milan</em></span>
+      <p>Rishtey jo dilon se judte hain. Aapke vishwas ka saathi.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Khojein</h4>
+      <a href="#">Shahar Se Rishta</a>
+      <a href="#">NRI Rishtey</a>
+      <a href="#">Naye Profiles</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">Hamare Baare Mein</a>
+      <a href="#">Suraksha Tips</a>
+      <a href="#">Sampark Karein</a>
+    </div>
+    <div class="footer-col">
+      <h4>Sampark</h4>
+      <a href="#">&#128222; 7992278379</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 ShubhMilan. Sabhi Adhikar Surakshit.</span>
+    <div class="footer-links">
+      <a href="#">Niti Gopniyata</a>
+      <a href="#">Niyam &amp; Shartein</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<!-- ============================================================
+     Real-time updates: Socket.IO client (served by our own backend)
+============================================================ -->
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js" defer></script>
+</body>
+</html>
